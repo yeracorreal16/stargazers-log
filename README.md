@@ -13,7 +13,7 @@ peliculas = [
 
 # Criterios de evaluacion
 calificacion_minima = 8
-anio_limite = 2020
+ano_limite = 2020
 
 # Funcion para contar los titulos que cumplen
 def contar_titulos(matriz, calificacion, anio):
