@@ -29,11 +29,11 @@ def contar_titulos(matriz, calificacion, anio):
 total = contar_titulos(
     peliculas,
     calificacion_minima,
-    anio_limite
+    ano_limite
 )
 
 # Mostrar el resultado
 print("CATALOGO DE PELICULAS")
 print("Calificacion minima:", calificacion_minima)
-print("Anio limite:", anio_limite)
+print("Ano limite:", ano_limite)
 print("Total de titulos que cumplen los criterios:", total)
