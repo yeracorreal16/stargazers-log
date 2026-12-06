@@ -16,11 +16,11 @@ calificacion_minima = 8
 ano_limite = 2020
 
 # Funcion para contar los titulos que cumplen
-def contar_titulos(matriz, calificacion, anio):
+def contar_titulos(matriz, calificacion, ano):
     contador = 0
 
     for pelicula in matriz:
-        if pelicula[2] >= calificacion and pelicula[1] >= anio:
+        if pelicula[2] >= calificacion and pelicula[1] >= ano:
             contador += 1
 
     return contador
